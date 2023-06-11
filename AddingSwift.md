@@ -32,3 +32,12 @@ One solution is USE_FRAMEWORKS=1 so try again:
 USE_FRAMEWORKS=static RCT_NEW_ARCH_ENABLED=1 pod install
 ```
 
+Hovewer I'm getting the following error when building:
+```
+In file included from /Users/boga/Work/OSS/RNMBGL/playgrounds/rtn-centered-text-swift-lib/example/ios/Pods/FlipperKit/iOS/Plugins/FlipperKitPluginUtils/FlipperKitLayoutHelpers/FlipperKitLayoutHelpers/UIColor+SKSonarValueCoder.mm:10:
+In file included from /Users/boga/Work/OSS/RNMBGL/playgrounds/rtn-centered-text-swift-lib/example/ios/Pods/FlipperKit/iOS/Plugins/FlipperKitPluginUtils/FlipperKitLayoutHelpers/FlipperKitLayoutHelpers/UIColor+SKSonarValueCoder.h:10:
+/Users/boga/Library/Developer/Xcode/DerivedData/example-edmfwgpssyfsohbizkvptrdhxupa/Build/Products/Debug-iphonesimulator/FlipperKit/FlipperKit.framework/Headers/SKMacros.h:11:9: fatal error: 'FBDefines/FBDefines.h' file not found
+#import <FBDefines/FBDefines.h>
+        ^~~~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+```

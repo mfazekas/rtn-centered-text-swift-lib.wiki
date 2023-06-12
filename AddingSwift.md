@@ -41,3 +41,5 @@ In file included from /Users/boga/Work/OSS/RNMBGL/playgrounds/rtn-centered-text-
         ^~~~~~~~~~~~~~~~~~~~~~~
 1 error generated.
 ```
+
+Another option is, adding a pre_install hook.
